@@ -18,4 +18,6 @@ if you want a more funsy version of this, wait for my strawpage!!! tw its VEEERY
 
 tanks 4 readin my README!
 
+update: STRAWPAGE IS NOW UUPPPP AAEE!!! GO CHECK IT OOOUTTT💖💖
+
 <img width="200" height="200" alt="1000001472" src="https://github.com/user-attachments/assets/605c9c4d-ae82-4aef-beab-1b87bdefc071" />
